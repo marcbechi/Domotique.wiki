@@ -49,7 +49,8 @@ For the software we begin with:
 
 * Arduino IDE for Eclipse (http://eclipse.baeyens.it/) everything is here. 
 
-## Arduino Code 
+## Differents Programs
+
 
 Download the .ZIP project and decompress on a folder.
 If you are using Arduino, and an Arduino Uno you should open .ino on arduino and download the program on the board. 
