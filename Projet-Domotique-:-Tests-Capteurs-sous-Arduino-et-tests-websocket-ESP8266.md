@@ -76,7 +76,7 @@ Ce capteur permet d’avoir la position angulaire comme une véritable boussole.
 Détection de la lumière :
 
 `
-#include <Metro.h>  // library
+include <Metro.h>  // library
 include <math.h> 
 Metro ledlightup = Metro(60,true);
 Metro processdata = Metro(50,true);
