@@ -75,7 +75,7 @@ Ce capteur permet d’avoir la position angulaire comme une véritable boussole.
 
 Détection de la lumière :
 
-+
+`
 #include <Metro.h>  // library
 #include <math.h> 
 Metro ledlightup = Metro(60,true);
@@ -219,10 +219,10 @@ void  ledup()     // data output
     Serial.print(" ");
     Serial.println(ledvalueG,DEC);       
 }
-+
+`
 
 Code de l'ultrason : 
-+
+`
 	#define trigPin 8  
 	#define echoPin 9  
 	  
@@ -256,11 +256,11 @@ Code de l'ultrason :
 	Serial.println(" cm");  
 	delay(1000);  
 }  
-+
+`
 
 Code Hacheur couplé à l'ultrason 
 
-+
+`
 const int AIA1 = 2;
 const int AIB1 = 3;
 const int BIA1 = 4;
@@ -322,7 +322,7 @@ void ultrason ()
   Serial.println(cm);
   delay(1000);
 }
-+
+`
 
 # ESP8266 Websocket Application
 
@@ -330,6 +330,6 @@ Pour commencer à travailler avec l’ESP8266, nous avons récupérer un code de
 
 Sur ce Smartphone Android, nous avons récupéré une application Android sur le Play Store : 
 
-image::https://github.com/marcbechi/Domotique/blob/master/Screenshot_2016-03-31-11-34-45.png[Play Store]
+![](https://github.com/marcbechi/Domotique/blob/master/Screenshot_2016-03-31-11-34-45.png)
 
 Cette application permet de se connecter au Websocket de l’ESP8266 et d’envoyer un message. 
