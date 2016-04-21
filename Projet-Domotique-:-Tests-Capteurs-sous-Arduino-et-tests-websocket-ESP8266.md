@@ -75,7 +75,7 @@ Ce capteur permet d’avoir la position angulaire comme une véritable boussole.
 
 Détection de la lumière :
 
-``
+`
 \#include <Metro.h>  // library <return>
 \#include <math.h> 
 Metro ledlightup = Metro\(60,true\);
@@ -219,7 +219,7 @@ void  ledup()     // data output
     Serial.print(" ");
     Serial.println(ledvalueG,DEC);       
 }
-``
+`
 
 Code de l'ultrason : 
 ``
