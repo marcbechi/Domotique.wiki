@@ -11,7 +11,8 @@ Quant à l’ESP8266, nous avons testé la connexion en websocket avec une appli
 
 
 
-	Dans un premier temps nous allons voir le matériel mit à notre disposition. 
+Dans un premier temps nous allons voir le matériel mit à notre disposition. 
+
 Pour réaliser les tests des différents capteurs nous un Arduino Micro. 
 Voici la liste des capteurs utilisés :
 
@@ -73,6 +74,7 @@ Nous avons également testé une boussole HMC5883L. Elle possède 5pins :
 Ce capteur permet d’avoir la position angulaire comme une véritable boussole.  Il est possible d’avoir un affichage graphique à l’aide d’un autre logiciel de programmation qui est Processing. Plus d’information sur le site suivant : (http://arduikyo.blogspot.fr/2013/08/hmc5883l-compass-arduino-processing.html)
 
 Détection de la lumière :
+
 `
 #include <Metro.h>  // library
 #include <math.h> 
@@ -221,7 +223,8 @@ void  ledup()     // data output
 `
 
 Code de l'ultrason : 
-`1.	#define trigPin 8  
+`
+1.	#define trigPin 8  
 2.	#define echoPin 9  
 3.	  
 4.	int dist = 0;  
@@ -254,9 +257,12 @@ Code de l'ultrason :
 31.	Serial.println(" cm");  
 32.	delay(1000);  
 33.	}  
+
 `
 
 Code Hacheur couplé à l'ultrason 
+
+
 `const int AIA1 = 2;
 const int AIB1 = 3;
 const int BIA1 = 4;
