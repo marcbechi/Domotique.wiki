@@ -76,11 +76,11 @@ Ce capteur permet d’avoir la position angulaire comme une véritable boussole.
 Détection de la lumière :
 
 ``
-\#include <Metro.h>  // library
+\#include <Metro.h>  // library <return>
 \#include <math.h> 
-Metro ledlightup = Metro(60,true);
-Metro processdata = Metro(50,true);
-Metro TcsTrigger = Metro(10,true);
+Metro ledlightup = Metro\(60,true\);
+Metro processdata = Metro\(50,true\);
+Metro TcsTrigger = Metro\(10,true\);
  
 int s0=8,s1=9,s2=10,s3=11; // port definition of color sensor
 int out=2;
@@ -88,41 +88,41 @@ int flag=0;  // initialization
 int counter=0;
 int countR=0,countG=0,countB=0;
 void setup()
-{
+\{
   Serial.begin(115200);
   pinMode(s0,OUTPUT);
   pinMode(s1,OUTPUT); 
   pinMode(s2,OUTPUT);
   pinMode(s3,OUTPUT); 
-}
+\}
  
-void TCS()
-{
+void TCS\(\)
+\{
   digitalWrite(s0,HIGH);
   digitalWrite(s1,HIGH);
   attachInterrupt(0, ISR_INTO, CHANGE);
  
-}
+\}
  
 void ISR_INTO()
-{
-  counter++;
-}
+\{
+  counter\+\+;
+\}
  
 int Raverage = 0;
 int Baverage = 0;
 int Gaverage = 0;
  
 void loop()       //   call function
-{
-  TCS();
-  if(TcsTrigger.check()){
-    Tcstrigger();
-  }
-  if(processdata.check()){
-    procedata();
-  }   
-  if(ledlightup.check()){ 
+\{
+  TCS\(\);
+  if\(TcsTrigger.check\(\)\)\{
+    Tcstrigger\(\);
+  \}
+  if\(processdata.check\(\)\)\{
+    procedata\(\);
+  \}   
+  if\(ledlightup.check()){ 
    ledup();
   }
  
