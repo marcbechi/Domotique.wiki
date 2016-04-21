@@ -75,8 +75,7 @@ Ce capteur permet d’avoir la position angulaire comme une véritable boussole.
 
 Détection de la lumière :
 
-`
-#include <Metro.h>  // library
+`#include <Metro.h>  // library
 #include <math.h> 
 Metro ledlightup = Metro(60,true);
 Metro processdata = Metro(50,true);
@@ -219,12 +218,10 @@ void  ledup()     // data output
     Serial.print(" ");
     Serial.println(ledvalueG,DEC);
        
-}
-`
+}`
 
 Code de l'ultrason : 
-`
-1.	#define trigPin 8  
+`1.	#define trigPin 8  
 2.	#define echoPin 9  
 3.	  
 4.	int dist = 0;  
@@ -256,9 +253,7 @@ Code de l'ultrason :
 30.	Serial.print(dist);  
 31.	Serial.println(" cm");  
 32.	delay(1000);  
-33.	}  
-
-`
+33.	}  `
 
 Code Hacheur couplé à l'ultrason 
 
