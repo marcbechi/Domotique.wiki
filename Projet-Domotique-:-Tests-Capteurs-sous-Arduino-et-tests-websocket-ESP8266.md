@@ -75,7 +75,8 @@ Ce capteur permet d’avoir la position angulaire comme une véritable boussole.
 
 Détection de la lumière :
 
-`#include <Metro.h>  // library
+`
+#include <Metro.h>  // library
 #include <math.h> 
 Metro ledlightup = Metro(60,true);
 Metro processdata = Metro(50,true);
@@ -216,44 +217,45 @@ void  ledup()     // data output
     Serial.print("G:");
     Serial.print(Gaverage,DEC);
     Serial.print(" ");
-    Serial.println(ledvalueG,DEC);
-       
-}`
+    Serial.println(ledvalueG,DEC);       
+}
+`
 
 Code de l'ultrason : 
-`1.	#define trigPin 8  
-2.	#define echoPin 9  
-3.	  
-4.	int dist = 0;  
-5.	void setup ()  
-6.	{  
-7.	Serial.begin (9600);  
-8.	  
-9.	pinMode(trigPin, OUTPUT);  
-10.	pinMode(echoPin, INPUT);  
-11.	}  
-12.	void loop()  
-13.	{  
-14.	long duration, distance;  
-15.	digitalWrite(trigPin, LOW);  
-16.	delayMicroseconds(2);  
-17.	digitalWrite(trigPin, HIGH);  
-18.	delayMicroseconds(10); //Trig déclenché 10ms sur HIGH  
-19.	digitalWrite(trigPin, LOW);  
-20.	  
-21.	  
-22.	// Calcul de l'écho  
-23.	duration = pulseIn(echoPin, HIGH);  
-24.	// Distance proportionnelle à la durée de sortie  
-25.	distance = duration*340/(2*10000); //Vitesse du son théorique  
-26.	  
-27.	dist = distance;  
-28.	  
-29.	Serial.print("distance: ");  
-30.	Serial.print(dist);  
-31.	Serial.println(" cm");  
-32.	delay(1000);  
-33.	}  `
+`	#define trigPin 8  
+	#define echoPin 9  
+	  
+	int dist = 0;  
+	void setup ()  
+	{  
+	Serial.begin (9600);  
+	  
+	pinMode(trigPin, OUTPUT);  
+	pinMode(echoPin, INPUT);  
+	}  
+	void loop()  
+	{  
+	long duration, distance;  
+	digitalWrite(trigPin, LOW);  
+	delayMicroseconds(2);  
+	digitalWrite(trigPin, HIGH);  
+	delayMicroseconds(10); //Trig déclenché 10ms sur HIGH  
+	digitalWrite(trigPin, LOW);  
+	  
+	  
+	// Calcul de l'écho  
+	duration = pulseIn(echoPin, HIGH);  
+	// Distance proportionnelle à la durée de sortie  
+	distance = duration*340/(2*10000); //Vitesse du son théorique  
+	  
+	dist = distance;  
+	  
+	Serial.print("distance: ");  
+	Serial.print(dist);  
+	Serial.println(" cm");  
+	delay(1000);  
+}  
+`
 
 Code Hacheur couplé à l'ultrason 
 
