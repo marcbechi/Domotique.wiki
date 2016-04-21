@@ -63,5 +63,5 @@ For the Android Application it's the same thing, you should import the project o
 
 
 Have fun ! :+1:  
-this is the end of my first wiki for my project. Think you all. 
+this is the end of my first wiki for my project. Thank you all. 
 
